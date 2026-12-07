@@ -19,7 +19,7 @@ const INSTALL_STEPS = [
     number: '02',
     title: 'Open the downloaded APK',
     description:
-      'Tap the finished download notification or locate StreamX-Elastic-Navigation-debug.apk inside your Android Files app.',
+      'Tap the finished download notification or locate streamx-57.apk inside your Android Files app.',
     icon: FileBox,
   },
   {

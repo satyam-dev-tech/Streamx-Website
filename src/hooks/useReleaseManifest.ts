@@ -51,7 +51,7 @@ export function useReleaseManifest() {
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
     } else {
-      link.setAttribute('download', release.apkFileName || 'StreamX-Elastic-Navigation-debug.apk');
+      link.setAttribute('download', release.apkFileName || 'streamx-57.apk');
       link.rel = 'noopener noreferrer';
     }
     document.body.appendChild(link);
