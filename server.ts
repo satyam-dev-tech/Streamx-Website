@@ -52,13 +52,13 @@ function loadReleaseManifest(): ReleaseManifest {
 
   return {
     appName: 'StreamX',
-    version: '4.9.1',
-    releaseDate: 'December 6, 2026',
+    version: '7.6.0',
+    releaseDate: 'December 30, 2026',
     fileSize: 'Size Optimized',
     androidCompatibility: 'Android 8.0+ (API 26+)',
     architecture: 'Universal (arm64-v8a / armeabi-v7a)',
-    apkFileName: 'streamx-57.apk',
-    downloadUrl: 'https://www.mediafire.com/file/5md9usv6vjoe7xb/streamx-57.apk/file',
+    apkFileName: 'StreamX-v7.6.0-Release.apk',
+    downloadUrl: 'https://github.com/satyam-dev-tech/Streamx-Source-Codes/releases/download/v7.6.0-release/StreamX-v7.6.0-Release.apk',
   };
 }
 
@@ -76,12 +76,12 @@ If a user asks about ANYTHING unrelated to StreamX (for example: general knowled
 
 VERIFIED STREAMX KNOWLEDGE BASE (do not invent unverified features, stats, or platforms):
 - Product Name: StreamX (Android movie and TV streaming application). Not available for iOS or desktop natively unless run via Android environment; never claim an iOS or Windows release exists.
-- Latest Version: ${manifest.version ?? '4.9.1'} (Released ${manifest.releaseDate ?? 'December 6, 2026'})
-- APK File Name: ${manifest.apkFileName ?? 'streamx-57.apk'}
+- Latest Version: ${manifest.version ?? '7.6.0'} (Released ${manifest.releaseDate ?? 'December 30, 2026'})
+- APK File Name: ${manifest.apkFileName ?? 'StreamX-v7.6.0-Release.apk'}
 - APK Size / Build: ${manifest.fileSize ?? 'Size Optimized'}
 - Android Compatibility: ${manifest.androidCompatibility ?? 'Android 8.0+ (API 26+)'}, ${manifest.architecture ?? 'Universal (arm64-v8a / armeabi-v7a)'}
-- Official APK Download URL: ${manifest.downloadUrl ?? 'https://www.mediafire.com/file/5md9usv6vjoe7xb/streamx-57.apk/file'}
-- Latest v${manifest.version ?? '4.9.1'} Update Highlights:
+- Official APK Download URL: ${manifest.downloadUrl ?? 'https://github.com/satyam-dev-tech/Streamx-Source-Codes/releases/download/v7.6.0-release/StreamX-v7.6.0-Release.apk'}
+- Latest v${manifest.version ?? '7.6.0'} Update Highlights:
   - Liquid Glass Navigation Bar: Translucent glass design with colourful reflections and a spacious capsule-shaped layout.
   - Water-Fluid Switching Animation: Active navigation indicator stretches, morphs, and flows smoothly between tabs for a realistic liquid effect.
   - Tap & Drag Gestures: Users can switch tabs by tapping or dragging, with the liquid indicator following their finger and smoothly settling on the selected destination.
@@ -101,12 +101,12 @@ VERIFIED STREAMX KNOWLEDGE BASE (do not invent unverified features, stats, or pl
   - Repository Manifest JSON URL: https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json
   - Setup note: Users can copy the manifest URL from the Extensions section and add it inside StreamX extension settings (if supported by their installed build).
 - 5-Step Android Installation Guide:
-  1. Download the StreamX APK (${manifest.apkFileName ?? 'streamx-57.apk'}).
+  1. Download the StreamX APK (${manifest.apkFileName ?? 'StreamX-v7.6.0-Release.apk'}).
   2. Open the downloaded APK from browser downloads or the Android Files app.
   3. Allow installation from this source if Android asks ("Install unknown apps" permission for your browser/file manager).
   4. Tap Install.
   5. Open StreamX and enjoy.
-- What's New in v${manifest.version ?? '4.9.1'}:
+- What's New in v${manifest.version ?? '7.6.0'}:
   - New Features: ${featuresList}
   - Improvements: ${improvementsList}
   - Bug Fixes: ${fixesList}

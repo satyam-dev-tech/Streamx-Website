@@ -28,13 +28,13 @@ export interface StreamXRelease {
 
 export const DEFAULT_RELEASE: StreamXRelease = {
   appName: 'StreamX',
-  version: '4.9.1',
-  releaseDate: 'December 6, 2026',
+  version: '7.6.0',
+  releaseDate: 'December 30, 2026',
   fileSize: 'Size Optimized',
   androidCompatibility: 'Android 8.0+ (API 26+)',
   architecture: 'Universal (arm64-v8a / armeabi-v7a)',
-  apkFileName: 'streamx-57.apk',
-  downloadUrl: 'https://www.mediafire.com/file/5md9usv6vjoe7xb/streamx-57.apk/file',
+  apkFileName: 'StreamX-v7.6.0-Release.apk',
+  downloadUrl: 'https://github.com/satyam-dev-tech/Streamx-Source-Codes/releases/download/v7.6.0-release/StreamX-v7.6.0-Release.apk',
   isPlaceholderBuild: false,
   whatsNew: {
     newFeatures: [
